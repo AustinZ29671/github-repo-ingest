@@ -1,4 +1,4 @@
-# github-repo-ingest
+# Hermes Skill: GitHub Repo Ingest
 
 Turn a public GitHub repository into a **fast, prompt-friendly evidence pack** for repo triage, architecture reconnaissance, and reuse-vs-rewrite judgment.
 
@@ -7,7 +7,7 @@ This project packages two things together:
 1. a **Hermes skill** that defines a repeatable repo-analysis workflow
 2. a **portable local helper** that creates a compact digest from any public GitHub repo URL
 
-Instead of throwing a raw GitHub link at an LLM and hoping it reads the right files, `github-repo-ingest` creates a cleaner first-pass input:
+Instead of throwing a raw GitHub link at an LLM and hoping it reads the right files, this skill creates a cleaner first-pass input:
 
 - repo metadata
 - a trimmed directory tree
@@ -47,7 +47,7 @@ If you inspect repos manually, the process is usually inconsistent:
 5. ask vague questions
 6. get vague answers
 
-`github-repo-ingest` shortens that loop into:
+`GitHub Repo Ingest` shortens that loop into:
 
 1. run ingest once
 2. get a stable digest
@@ -250,7 +250,7 @@ Good question.
 
 This repository exists because the goal here is slightly different.
 
-`github-repo-ingest` is optimized for **Hermes-oriented first-pass repo analysis**, not for being a full general-purpose ingestion product.
+`GitHub Repo Ingest` is optimized for **Hermes-oriented first-pass repo analysis**, not for being a full general-purpose ingestion product.
 
 The current design stays intentionally thin so that it is:
 - easy to understand
